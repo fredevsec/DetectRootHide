@@ -1,4 +1,4 @@
-# Dopamine RootHide Detection
+# iOS RootHide Detection
 
 ![Wallpaper with a split apple emblem, rainbow code, and a white silhouette](assets/cover.png)
 
